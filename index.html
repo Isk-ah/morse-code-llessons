@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Morse Code Lessons</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header>
+      <h1>Morse Code Lessons</h1>
+      <p>Practice the alphabet continuously and decode Morse messages.</p>
+    </header>
+
+    <section class="practice card">
+      <h2>Alphabet Practice</h2>
+      <p>Keep practicing letters continuously. Type the Morse code for each letter.</p>
+      <div class="level-overview">
+        <div><strong>Letter</strong> <span id="alphabetLetter">A</span></div>
+        <div><strong>Morse</strong> <span id="alphabetMorse">?</span></div>
+      </div>
+      <label>
+        Your answer:
+        <input id="alphabetAnswer" type="text" placeholder="Type dots and dashes e.g. .-" />
+      </label>
+      <div class="button-row">
+        <button id="alphabetNext">Next Letter</button>
+        <button id="alphabetCheck">Check Answer</button>
+        <button id="alphabetPlay">Play Letter</button>
+        <button id="alphabetPlayInput">Play Answer</button>
+      </div>
+      <div class="status" id="alphabetFeedback">Start practicing the alphabet.</div>
+    </section>
+
+    <section class="quick-practice card">
+      <h2>Quick Letter Quiz</h2>
+      <p>Type the Morse code for the shown letter. Press Enter to submit.</p>
+      <div class="level-overview">
+        <div><strong>Letter</strong> <span id="quickLetter">A</span></div>
+      </div>
+      <label>
+        Your answer:
+        <input id="quickAnswer" type="text" placeholder="Type dots and dashes e.g. .-" />
+      </label>
+      <div class="status" id="quickFeedback">Type the Morse code for the letter shown above.</div>
+    </section>
+
+    <section class="levels card">
+      <h2>Message Levels</h2>
+      <p>Decode Morse messages in a separate level progression.</p>
+      <div class="level-overview">
+        <div><strong>Level</strong> <span id="levelNumber">1</span>/100</div>
+        <div><strong>Type</strong> <span id="levelType">Message</span></div>
+      </div>
+      <div class="level-box">
+        <div class="level-label" id="levelLabel">Message</div>
+        <div class="level-display" id="levelDisplay">...</div>
+      </div>
+      <label>
+        Your answer:
+        <input id="levelAnswer" type="text" placeholder="Type the Morse code or decoded text" />
+      </label>
+      <div class="button-row">
+        <button id="levelStart">Start Level</button>
+        <button id="checkLevel">Check Answer</button>
+        <button id="playLevel">Play Morse</button>
+        <button id="playInput">Play Answer</button>
+        <button id="nextLevel">Next Level</button>
+      </div>
+      <div class="status" id="levelFeedback">Press Start Level to begin.</div>
+    </section>
+
+    <section class="quiz card">
+      <h2>Quiz Practice</h2>
+      <p>Guess the letter or number from Morse. Unlock this quiz after completing the alphabet lessons.</p>
+      <div class="quiz-area">
+        <div class="quiz-display" id="quizDisplay">Press Start to begin</div>
+        <button id="quizStart">Start Quiz</button>
+      </div>
+      <label>
+        Your answer:
+        <input id="quizAnswer" type="text" placeholder="Type a letter or digit" maxlength="3" />
+      </label>
+      <div class="button-row">
+        <button id="submitAnswer">Submit</button>
+        <button id="playQuiz">Play Morse</button>
+      </div>
+      <div class="status" id="quizStatus"></div>
+    </section>
+
+    <section class="reference card">
+      <h2>Morse Code Chart</h2>
+      <div class="chart" id="chart"></div>
+    </section>
+
+    <footer>
+      <p>Built to help you learn and memorize Morse code quickly.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
